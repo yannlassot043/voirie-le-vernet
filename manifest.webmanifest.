@@ -1,0 +1,17 @@
+{
+  "name": "Voirie Le Vernet",
+  "short_name": "Voirie",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#244b3c",
+  "icons": [
+    {
+      "src": "Icon-512(1).png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
